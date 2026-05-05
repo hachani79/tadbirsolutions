@@ -1,0 +1,61 @@
+# GitHub Pages Configuration Guide
+
+## Steps to Deploy Your Tadbir Solutions Website
+
+### 1. Create a GitHub Repository
+   - Go to github.com and log in
+   - Click "New repository"
+   - Name it: `tadbir-solutions` or your preferred name
+   - Add description: "Professional website for Tadbir Solutions"
+   - Choose "Public" (for free GitHub Pages)
+   - Do NOT initialize with README yet
+
+### 2. Clone and Setup Locally
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/tadbir-solutions.git
+   cd tadbir-solutions
+   ```
+
+### 3. Add Files
+   - Copy index.html to your folder
+   - Copy style.css to your folder
+   - Copy README.md to your folder
+   - Create .gitignore file with contents provided
+
+### 4. Commit and Push
+   ```bash
+   git add .
+   git commit -m "Initial commit: Tadbir Solutions website"
+   git push origin main
+   ```
+
+### 5. Enable GitHub Pages
+   - Go to your repository settings
+   - Scroll to "Pages" section
+   - Under "Build and deployment"
+   - Select "Deploy from a branch"
+   - Choose branch: main
+   - Click Save
+
+### 6. Your Website is Live! 🎉
+   - Access at: https://YOUR-USERNAME.github.io/tadbir-solutions
+
+### 7. Custom Domain (Optional)
+   - Buy a domain name
+   - In GitHub Pages settings, add your domain
+   - Add DNS records as instructed by your domain provider
+
+## File Structure Required
+```
+tadbir-solutions/
+├── index.html
+├── style.css
+├── README.md
+└── .gitignore
+```
+
+## Tips
+- Make sure index.html and style.css are in the root directory
+- GitHub Pages automatically serves index.html
+- Changes push automatically after you commit
+- Your site will be ready in 1-5 minutes after enabling Pages
